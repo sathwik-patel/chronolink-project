@@ -1,0 +1,12 @@
+{
+  "installCommand": "npm install --include=dev",
+  "buildCommand": "npm run postinstall",
+  "startCommand": "cd backend && node server.js",
+  "framework": "node",
+  "nodeVersion": "20",
+  "regions": ["fra1"],
+  "environment": {
+    "NODE_ENV": "production",
+    "NPM_CONFIG_PRODUCTION": "false"
+  }
+}
